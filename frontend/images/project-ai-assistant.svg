@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">AI document assistant illustration</title>
+  <desc id="desc">An uploaded document is checked by an assistant and used to answer a question.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#293323"/>
+      <stop offset="1" stop-color="#111510"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#c5f36a" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#c5f36a" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="718" cy="275" r="215" fill="url(#glow)"/>
+  <rect x="123" y="100" width="270" height="340" rx="12" fill="#171c17" stroke="#617052" stroke-width="2"/>
+  <path d="M164 166h141m-141 28h177m-177 28h158m-158 57h103m-103 28h157m-157 28h135" stroke="#65705e" stroke-linecap="round" stroke-width="8" opacity=".7"/>
+  <path d="M331 100v70h62" fill="#252e22"/>
+  <path d="M331 100v70h62" fill="none" stroke="#617052" stroke-width="2"/>
+  <rect x="158" y="360" width="193" height="45" rx="5" fill="#c5f36a" fill-opacity=".12" stroke="#c5f36a" stroke-opacity=".65"/>
+  <circle cx="181" cy="382" r="8" fill="#c5f36a"/>
+  <path d="m177 382 3 3 6-7" fill="none" stroke="#111510" stroke-width="2"/>
+  <text x="198" y="386" fill="#d5efad" font-family="monospace" font-size="12">DOCUMENT VERIFIED</text>
+  <path d="M425 270h72" stroke="#c5f36a" stroke-width="2" stroke-dasharray="6 8"/>
+  <circle cx="425" cy="270" r="5" fill="#c5f36a"/>
+  <rect x="512" y="115" width="325" height="310" rx="14" fill="#171c17" stroke="#58664b" stroke-width="2"/>
+  <path d="M512 166h325" stroke="#394234" stroke-width="2"/>
+  <circle cx="546" cy="141" r="12" fill="#c5f36a" fill-opacity=".18" stroke="#c5f36a"/>
+  <path d="M541 141h10m-5-5v10" stroke="#c5f36a" stroke-width="1.5"/>
+  <text x="569" y="146" fill="#d8ddcf" font-family="monospace" font-size="13" letter-spacing="1">DOC ASSISTANT</text>
+  <rect x="548" y="193" width="231" height="74" rx="8" fill="#222920"/>
+  <text x="565" y="222" fill="#aeb6a4" font-family="sans-serif" font-size="14">What does the guide say</text>
+  <text x="565" y="244" fill="#aeb6a4" font-family="sans-serif" font-size="14">about offline storage?</text>
+  <rect x="577" y="288" width="232" height="104" rx="8" fill="#283222" stroke="#64774d"/>
+  <text x="594" y="317" fill="#c5f36a" font-family="monospace" font-size="11">ANSWER · FROM YOUR DOCS</text>
+  <text x="594" y="345" fill="#d9ded3" font-family="sans-serif" font-size="13">Your data is stored locally</text>
+  <text x="594" y="367" fill="#d9ded3" font-family="sans-serif" font-size="13">in a SQLite database.</text>
+</svg>

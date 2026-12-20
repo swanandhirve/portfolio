@@ -1,0 +1,9 @@
+# Keep the public portfolio assets on an explicit allowlist.
+frontend/images/*
+!frontend/images/project-electron.svg
+!frontend/images/project-ai-assistant.svg
+!frontend/images/Swanand.pdf
+
+# Keep local backend secrets and installed packages out of uploads.
+backend/.env
+backend/node_modules/

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Selected software engineering projects by Swanand Hirve." />
+    <title>Projects | Swanand Hirve</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./index.js" defer></script>
+  </head>
+  <body>
+    <nav id="navbar" aria-label="Main navigation">
+      <a class="brand" href="./index.html" aria-label="Swanand Hirve, home">SH<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
+      <ul id="nav-links">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./experience.html">Experience</a></li>
+        <li><a class="nav-current" aria-current="page" href="./projects.html">Projects</a></li>
+        <li><a href="./skills.html">Skills</a></li>
+        <li><a href="./freelancing.html">Freelancing</a></li>
+        <li><a class="nav-contact" href="./index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main class="page-main">
+      <header class="page-hero">
+        <p class="eyebrow">PROJECTS / SELECTED WORK</p>
+        <h1>Solving problems<br /><span>with software.</span></h1>
+        <p class="page-lead">Product work drawn from my professional experience, from robust desktop features to AI-assisted document workflows.</p>
+      </header>
+      <section class="section page-section">
+        <article class="detail-project">
+          <img src="./images/project-electron.svg" alt="Illustration of an Electron app with a data grid and 3D model" />
+          <div>
+            <p class="eyebrow">01 / DESKTOP APPLICATION · CI/CD</p>
+            <h2>Electron app &amp; release pipeline</h2>
+            <p>Improved an Electron desktop application by diagnosing UI, grid, and logic issues; refining Syncfusion JS data grids and Xeokit 3D viewers; and adding Node.js and Express features backed by SQLite3 for local, offline use.</p>
+            <p>Automated Windows installer builds using GitHub Actions and Advanced Installer to remove manual packaging steps.</p>
+            <div class="tag-list"><span>Electron</span><span>SQLite3</span><span>Syncfusion JS</span><span>Xeokit</span><span>GitHub Actions</span></div>
+          </div>
+        </article>
+        <article class="detail-project detail-project-reverse">
+          <img src="./images/project-ai-assistant.svg" alt="Illustration of a document being checked by an AI assistant" />
+          <div>
+            <p class="eyebrow">02 / AI INTEGRATION · DOCUMENTS</p>
+            <h2>AI document assistant</h2>
+            <p>Integrated a Claude-powered assistant into a desktop application to validate uploaded PDF, DOC, and TXT files, and answer user questions using product documentation.</p>
+            <p>Connected document uploads, API requests, and response display through Node.js, Express.js, and JavaScript.</p>
+            <div class="tag-list"><span>Claude API</span><span>Node.js</span><span>Express.js</span><span>JavaScript</span></div>
+          </div>
+        </article>
+        <p class="project-note">These projects describe work completed as part of my engineering roles. <a href="https://github.com/swanandhirve" target="_blank" rel="noopener noreferrer">Visit my GitHub profile <span aria-hidden="true">↗</span></a></p>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="./index.html">SH<span>.</span></a>
+      <p>Designed and built by Swanand Hirve.</p>
+      <a href="./index.html">Back to home ↑</a>
+    </footer>
+  </body>
+</html>

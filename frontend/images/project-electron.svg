@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Electron desktop application illustration</title>
+  <desc id="desc">A stylized data grid and three-dimensional model inside a desktop app window.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#293323"/>
+      <stop offset="1" stop-color="#111510"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#252c23"/>
+      <stop offset="1" stop-color="#171b17"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="786" cy="112" r="155" fill="#c5f36a" opacity=".06"/>
+  <circle cx="187" cy="481" r="180" fill="#c5f36a" opacity=".04"/>
+  <rect x="111" y="91" width="738" height="358" rx="14" fill="#0d100e" stroke="#667356" stroke-opacity=".7" stroke-width="2"/>
+  <path d="M111 132h738" stroke="#434c3e" stroke-width="2"/>
+  <circle cx="139" cy="111" r="5" fill="#c5f36a"/>
+  <circle cx="158" cy="111" r="5" fill="#78866a"/>
+  <circle cx="177" cy="111" r="5" fill="#596250"/>
+  <rect x="139" y="153" width="422" height="265" rx="7" fill="url(#panel)" stroke="#394234"/>
+  <text x="164" y="184" fill="#c5f36a" font-family="monospace" font-size="13" letter-spacing="2">LOCAL DATA / GRID VIEW</text>
+  <path d="M160 205h380M160 250h380M160 295h380M160 340h380M160 385h380M285 205v200M410 205v200" stroke="#3b4436" stroke-width="1"/>
+  <g fill="#c4c9bd" font-family="monospace" font-size="12">
+    <text x="173" y="234">MODEL_A</text><text x="304" y="234">READY</text><text x="429" y="234">12.4 MB</text>
+    <text x="173" y="279">MODEL_B</text><text x="304" y="279">SYNCED</text><text x="429" y="279">08.1 MB</text>
+    <text x="173" y="324">MODEL_C</text><text x="304" y="324">READY</text><text x="429" y="324">16.2 MB</text>
+    <text x="173" y="369">MODEL_D</text><text x="304" y="369">SAVED</text><text x="429" y="369">04.9 MB</text>
+  </g>
+  <rect x="587" y="153" width="237" height="265" rx="7" fill="url(#panel)" stroke="#394234"/>
+  <text x="611" y="184" fill="#c5f36a" font-family="monospace" font-size="13" letter-spacing="2">3D VIEW</text>
+  <path d="m702 229 66 38v77l-66 37-66-37v-77z" fill="#687a54" fill-opacity=".26" stroke="#c5f36a" stroke-width="2"/>
+  <path d="m702 229v76m66-38-66 38-66-38m66 38v76m0-76 66 39" fill="none" stroke="#c5f36a" stroke-opacity=".8" stroke-width="2"/>
+  <circle cx="702" cy="305" r="5" fill="#c5f36a"/>
+  <text x="611" y="391" fill="#a5ad9a" font-family="monospace" font-size="11">OFFLINE READY · SQLITE</text>
+</svg>
